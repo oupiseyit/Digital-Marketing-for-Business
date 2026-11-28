@@ -46,7 +46,7 @@ Books on marketing strategy (English, with Khmer editions):
 
 ## How it works
 
-- Each chapter quiz has 30 multiple-choice questions, shown in English and Khmer. The Ch1–Ch4 review quizzes add 20 deeper questions each, drawn from the chapter summaries.
+- Each chapter quiz has about 30 multiple-choice questions, shown in English and Khmer. The number follows the chapter's content, so a thin or dense chapter can have fewer or more; the page counts the questions itself. The Ch1–Ch4 review quizzes add 20 deeper questions each, drawn from the chapter summaries.
 - Pick one answer per question. You can change your answers until you finish; nothing is marked yet.
 - Above the questions, choose **Language · ភាសា**: English + ខ្មែរ (default), ខ្មែរ only, or English only. This switches the questions, options, and answers. Your choice is remembered for the other quizzes.
 - Tick **Random questions · សំណួរចៃដន្យ** or **Random options · ជម្រើសចៃដន្យ** to shuffle the order. **Restart** reshuffles.

@@ -220,11 +220,11 @@ form:not(:has(.finish-toggle:checked)) .result > span:has(.score) {
   font-weight: 600;
 }
 .score::after {
-  content: counter(score);
+  content: counter(score) " / " var(--total, "?");
   color: var(--accent);
 }
 .answered::after {
-  content: "Answered " counter(answered) " / " var(--total, "30");
+  content: "Answered " counter(answered) " / " var(--total, "?");
   color: var(--muted);
   font-weight: 400;
 }

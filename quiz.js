@@ -67,6 +67,17 @@ function setupQuiz(form) {
   });
   const bar = form.querySelector(".result");
 
+  // The question count comes from the page itself, so a chapter can have any number of questions.
+  // quiz.css reads --total for "Answered x / N" and the final score; the Khmer header is patched to match.
+  form.style.setProperty("--total", `"${questions.length}"`);
+  const khmerDigits = String(questions.length).replace(/\d/g, (d) => "០១២៣៤៥៦៧៨៩"[d]);
+  const headerKm = document.querySelector("header .km");
+  if (headerKm)
+    headerKm.textContent = headerKm.textContent.replace(
+      /[០-៩\d]+(?= សំណួរ)/,
+      khmerDigits
+    );
+
   const tools = document.createElement("div");
   tools.className = "tools";
   tools.innerHTML = `
