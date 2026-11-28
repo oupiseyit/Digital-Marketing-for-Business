@@ -68,15 +68,12 @@ function setupQuiz(form) {
   const bar = form.querySelector(".result");
 
   // The question count comes from the page itself, so a chapter can have any number of questions.
-  // quiz.css reads --total for "Answered x / N" and the final score; the Khmer header is patched to match.
+  // quiz.css reads --total for "Answered x / N" and the final score; the header count is set below.
   form.style.setProperty("--total", `"${questions.length}"`);
-  const khmerDigits = String(questions.length).replace(/\d/g, (d) => "០១២៣៤៥៦៧៨៩"[d]);
-  const headerKm = document.querySelector("header .km");
-  if (headerKm)
-    headerKm.textContent = headerKm.textContent.replace(
-      /[០-៩\d]+(?= សំណួរ)/,
-      khmerDigits
-    );
+  // The header marks its count as <span class="qcount">; show it in Khmer digits.
+  const qcount = document.querySelector("header .qcount");
+  if (qcount)
+    qcount.textContent = String(questions.length).replace(/\d/g, (d) => "០១២៣៤៥៦៧៨៩"[d]);
 
   const tools = document.createElement("div");
   tools.className = "tools";
