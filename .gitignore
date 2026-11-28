@@ -7,3 +7,6 @@ node_modules/
 
 # Word lock files
 ~$*
+
+# graphify working files (the published graph lives in /graph)
+graphify-out/
