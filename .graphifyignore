@@ -1,0 +1,2 @@
+# graphify: skip the published knowledge graph (it is graphify's own output)
+graph/
