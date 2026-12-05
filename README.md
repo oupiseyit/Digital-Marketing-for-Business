@@ -45,6 +45,17 @@ Books on marketing strategy (English, with Khmer editions):
 | _Blue Ocean Shift_ · វិថីសមុទ្រខៀវ (2017) | W. Chan Kim & Renée Mauborgne | Summary: [View online](https://oupiseyit.github.io/Digital-Marketing-for-Business/Strategy_Blue%20Ocean%20Shift/Blue_Ocean_Shift_Summary.html)<br>Q&A: [Download .docx](Strategy_Blue%20Ocean%20Shift/Digital_Marketing_Blue_Ocean_Shift_QA_English_Khmer.docx) · [Download PDF](Strategy_Blue%20Ocean%20Shift/Digital_Marketing_Blue_Ocean_Shift_QA_English_Khmer.pdf) | [Open Learn Q&A](https://oupiseyit.github.io/Digital-Marketing-for-Business/learn.html?quiz=Strategy_Blue%20Ocean%20Shift/Blue_Ocean_Shift_Quiz.html) | [Open quiz](https://oupiseyit.github.io/Digital-Marketing-for-Business/Strategy_Blue%20Ocean%20Shift/Blue_Ocean_Shift_Quiz.html) |
 | _Purple Cow_ · គោពណ៌ស្វាយ (2003)          | Seth Godin                    | Summary: [View online](https://oupiseyit.github.io/Digital-Marketing-for-Business/Strategy_Purple%20Cow/Purple_Cow_Summary.html)<br>Q&A: [Download .docx](Strategy_Purple%20Cow/Digital_Marketing_Purple_Cow_QA_English_Khmer.docx) · [Download PDF](Strategy_Purple%20Cow/Digital_Marketing_Purple_Cow_QA_English_Khmer.pdf)                             | [Open Learn Q&A](https://oupiseyit.github.io/Digital-Marketing-for-Business/learn.html?quiz=Strategy_Purple%20Cow/Purple_Cow_Quiz.html)               | [Open quiz](https://oupiseyit.github.io/Digital-Marketing-for-Business/Strategy_Purple%20Cow/Purple_Cow_Quiz.html)               |
 
+## Knowledge graph
+
+An interactive map of the course material: **826 concepts, 1,237 links, 58 topic clusters** covering Ch1–Ch7, the Marketing 5.0/6.0/7.0 books, and the Purple Cow and Blue Ocean Shift summaries. Open it, then search for a concept or click a node to see where it appears.
+
+[Open the knowledge graph](https://oupiseyit.github.io/Digital-Marketing-for-Business/graph/)
+
+- Each dot is a concept; each line is a relationship found in the slides, handouts, or quizzes. Colors group related concepts into clusters (for example "Ch7 Message Strategies & Appeals" or "Marketing 7.0 Customer Experience"). Untick a cluster in the side panel to hide it.
+- About 70% of the links are stated directly in the source files and about 30% are inferred (average confidence 0.82). Treat inferred links as hints, not facts.
+- It was built with [graphify](https://pypi.org/project/graphifyy/) and the course files in this repo. The Marketing book quizzes and the Ch3/Ch4 quiz pages were re-read in full after a first partial pass. The Ch7 Photography & Videography deck was transcribed from its slide images, because the PDF text is garbled.
+- The page is a snapshot. It does not update when a chapter changes; rebuild it with graphify and copy the new `graph.html` to `graph/index.html`.
+
 ## How it works
 
 - Each chapter quiz has about 30 multiple-choice questions, shown in English and Khmer. The number follows the chapter's content, so a thin or dense chapter can have fewer or more; the page counts the questions itself. The Ch1–Ch4 review quizzes add 20 deeper questions each, drawn from the chapter summaries.
@@ -60,11 +71,11 @@ The quiz is for self-study. The correct answers can be seen in the page source.
 
 ## Source
 
-Questions are based on the course slides: _Ch1_Introduction to Digital Marketing.pdf_, _Marketing 7.0.pdf_ (Kotler, Kartajaya & Setiawan, 2026), _Ch3_Types of Organizations.pdf_ (Kotler, Kartajaya & Setiawan, 2021, _Marketing 5.0_; Digital Marketing Institute, 2021), and _Ch4_Marketing Plan & Marketing Research.pdf_ (Marshall & Johnson, 2019, _Marketing Management_; Chaffey, _E-Business and E-Commerce Management_; Cambodia 4.0, 2021), and _Ch5_The Keys to Unlocking the Human Minds.pdf_ (Kotler, Kartajaya & Setiawan, 2026, _Marketing 7.0_). The Ch1 summary and review quiz are based on _Ch1_Introduction to Digital Marketing.pdf_.
+Questions are based on the course slides: _Ch1_Introduction to Digital Marketing.pdf_, _Marketing 7.0.pdf_ (Kotler, Kartajaya & Setiawan, 2026), _Ch3_Types of Organizations.pdf_ (Kotler, Kartajaya & Setiawan, 2021, _Marketing 5.0_; Digital Marketing Institute, 2021), _Ch4_Marketing Plan & Marketing Research.pdf_ (Marshall & Johnson, 2019, _Marketing Management_; Chaffey, _E-Business and E-Commerce Management_; Cambodia 4.0, 2021), _Ch5_The Keys to Unlocking the Human Minds.pdf_ and _Ch6_Essential Marketing Stimuli for Engaging the Human Mind.pdf_ (both Kotler, Kartajaya & Setiawan, 2026, _Marketing 7.0_), and for Ch7, _Ch7_Content Marketing_1.pdf_ (Digital Marketing Institute, 2021; Kingsnorth, 2019, _Digital Marketing Strategy_; State Bank of India, 2023) and _Ch7_Photography & Videography.pdf_ (Ya. C, 2026, _Photography & Videography for Multimedia_). The Ch1 summary and review quiz are based on _Ch1_Introduction to Digital Marketing.pdf_.
 
 ## Editing this repo
 
-Each chapter has its own folder with its slides, Q&A handout, and `ChN_Quiz.html`. [`learn.html`](learn.html) at the root is the Learn Q&A page: it reads a quiz page's questions via `learn.html?quiz=<folder>/<ChN_Quiz.html>`, so new quizzes need only a README link. Ch1 also has a bilingual summary, a review Q&A handout (also as the web page `Ch1_Review_QA.html`), and `Ch1_Review_Quiz.html`. All quizzes share one stylesheet, [`quiz.css`](quiz.css), and one script, [`quiz.js`](quiz.js). Pushing to `main` updates the GitHub Pages site automatically.
+Each chapter has its own folder with its slides, Q&A handout, and `ChN_Quiz.html`. [`learn.html`](learn.html) at the root is the Learn Q&A page: it reads a quiz page's questions via `learn.html?quiz=<folder>/<ChN_Quiz.html>`, so new quizzes need only a README link. Ch1 also has a bilingual summary, a review Q&A handout (also as the web page `Ch1_Review_QA.html`), and `Ch1_Review_Quiz.html`. All quizzes share one stylesheet, [`quiz.css`](quiz.css), and one script, [`quiz.js`](quiz.js). Pushing to `main` updates the GitHub Pages site automatically. The knowledge graph page [`graph/index.html`](graph/index.html) is a generated file (graphify's working folder `graphify-out/` is git-ignored), so edit the course files, not the graph page.
 
 A pre-commit hook formats staged HTML, CSS, Markdown, and JSON files with Prettier. To turn it on after cloning, run this once:
 
