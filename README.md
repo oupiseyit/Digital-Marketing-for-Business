@@ -4,7 +4,7 @@ Interactive English–Khmer quizzes for the 8-week **Digital Marketing for Busin
 
 តេស្តអន្តរកម្មជាភាសាអង់គ្លេស និងខ្មែរ សម្រាប់វគ្គសិក្សា Digital Marketing for Business។
 
-[GitHub repository](https://github.com/oupiseyit/Digital-Marketing-for-Business) · [Live site](https://oupiseyit.github.io/Digital-Marketing-for-Business/) · [Knowledge graph](https://oupiseyit.github.io/Digital-Marketing-for-Business/graph/)
+[GitHub repository](https://github.com/oupiseyit/Digital-Marketing-for-Business) · [Live site](https://oupiseyit.github.io/Digital-Marketing-for-Business/) · [Knowledge graph](https://oupiseyit.github.io/Digital-Marketing-for-Business/graph/) · [Course syllabus](Course%20Syllabus_16th%20Batch.pdf)
 
 ## About the course
 
